@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Christmas Greeting for Trishia</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="snow-container" id="snow"></div>
+
+    <main class="christmas-card">
+
+        <div class="decoration decoration-top">
+            ✧
+        </div>
+
+        <section class="greeting">
+
+            <p class="eyebrow">
+                A LITTLE CHRISTMAS SURPRISE
+            </p>
+
+            <h1>
+                Dear <span>Trishia,</span>
+            </h1>
+
+            <h2>
+                Merry Christmas!
+            </h2>
+
+            <div class="separator">
+                <span>✦</span>
+            </div>
+
+            <p class="message">
+                May your Christmas be filled with
+                warmth, happiness, and beautiful
+                little moments worth remembering.
+            </p>
+
+            <p class="closing">
+                With love,
+            </p>
+
+            <div class="signature">
+                Someone who wishes you well ♡
+            </div>
+
+        </section>
+
+
+        <section class="bouquet">
+
+            <img src="daisy_bouquet.png" alt="A bouquet of beautiful daisies">
+
+        </section>
+
+        <div class="decoration decoration-bottom">
+            ✧
+        </div>
+
+
+
+    </main>
+
+    <script>
+
+        const snow = document.getElementById("snow");
+
+        for (let i = 0; i < 35; i++) {
+
+            const flake = document.createElement("span");
+
+            flake.classList.add("snowflake");
+
+            flake.style.left = Math.random() * 100 + "%";
+
+            flake.style.animationDuration =
+                (5 + Math.random() * 10) + "s";
+
+            flake.style.animationDelay =
+                Math.random() * 10 + "s";
+
+            flake.style.opacity =
+                0.2 + Math.random() * 0.5;
+
+            flake.style.fontSize =
+                (8 + Math.random() * 12) + "px";
+
+            flake.innerHTML = "❄";
+
+            snow.appendChild(flake);
+
+        }
+
+    </script>
+
+</body>
+
+</html>
